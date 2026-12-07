@@ -11,13 +11,59 @@ _Software developer from Colombia — Java/Spring Boot, React/Next.js and applie
 
 ## Demos recientes
 
-_Clic en cada vista previa para ver el video completo con narración._
+### Finsyght
 
-<table>
-<tr><td width="33%" valign="top"><a href="https://diegoecasas.github.io/diegoecasas/media/finsyght.mp4"><img src="media/finsyght.gif" alt="Demo de Finsyght"></a><br><b>Finsyght</b><br><sub>Auditoría local de cuentas por pagar: detecta pagos dobles, sobrecostos y proveedores sospechosos. Lee facturas DIAN.</sub></td><td width="33%" valign="top"><a href="https://diegoecasas.github.io/diegoecasas/media/fixy.mp4"><img src="media/fixy.gif" alt="Demo de Fixy"></a><br><b>Fixy</b><br><sub>Describes la falla del carro con texto o foto, recibes diagnóstico y precio estimado, y talleres verificados compiten.</sub></td><td width="33%" valign="top"><a href="https://diegoecasas.github.io/diegoecasas/media/tudomi.mp4"><img src="media/tudomi.gif" alt="Demo de TuDomi"></a><br><b>TuDomi</b><br><sub>Página de pedidos propia para restaurantes: 0 % comisión y domicilios por WhatsApp.</sub></td></tr>
-<tr><td width="33%" valign="top"><a href="https://diegoecasas.github.io/diegoecasas/media/geoproyeccion.mp4"><img src="media/geoproyeccion.gif" alt="Demo de Geoproyección"></a><br><b>Geoproyección</b><br><sub>Atlas animado y pronóstico de dengue y varicela en 1.122 municipios con 16 años de datos Sivigila.</sub></td><td width="33%" valign="top"><a href="https://diegoecasas.github.io/diegoecasas/media/taller.mp4"><img src="media/taller.gif" alt="Demo de Asistente de taller"></a><br><b>Asistente de taller</b><br><sub>Chat que responde sobre bahías, mecánicos, citas y repuestos generando consultas Cypher sobre Neo4j.</sub></td><td width="33%" valign="top"><a href="https://diegoecasas.github.io/diegoecasas/media/turnos.mp4"><img src="media/turnos.gif" alt="Demo de Turnos"></a><br><b>Turnos</b><br><sub>Programación mensual del personal de imágenes diagnósticas con reglas laborales colombianas.</sub></td></tr>
-<tr><td width="33%" valign="top"><a href="https://diegoecasas.github.io/diegoecasas/media/inchcape.mp4"><img src="media/inchcape.gif" alt="Demo de Inchcape Insight Engine"></a><br><b>Inchcape Insight Engine</b><br><sub>Tablero de ventas, finanzas, operación y posventa con alertas automáticas.</sub></td><td width="33%" valign="top"><a href="https://diegoecasas.github.io/diegoecasas/media/mie.mp4"><img src="media/mie.gif" alt="Demo de Motor Insight Engine"></a><br><b>Motor Insight Engine</b><br><sub>Marketing, leads y ventas de concesionarios sobre Salesforce, con acceso por rol.</sub></td><td width="33%" valign="top"><a href="https://diegoecasas.github.io/diegoecasas/media/turnia.mp4"><img src="media/turnia.gif" alt="Demo de Turnia"></a><br><b>Turnia</b><br><sub>Cuadro de guardia y permisos generado automáticamente, con equidad de cargas y sin internet.</sub></td></tr>
-</table>
+Auditoría local de cuentas por pagar: detecta pagos dobles, sobrecostos y proveedores sospechosos. Lee facturas DIAN.
+
+https://github.com/user-attachments/assets/73ffaeea-260f-4dbc-8569-7313ee45cd34
+
+### Fixy
+
+Describes la falla del carro con texto o foto, recibes diagnóstico y precio estimado, y talleres verificados compiten.
+
+https://github.com/user-attachments/assets/1eab9e46-4a07-4bb2-bd70-525ab3d3dac3
+
+### TuDomi
+
+Página de pedidos propia para restaurantes: 0 % comisión y domicilios por WhatsApp.
+
+https://github.com/user-attachments/assets/7f40a123-8f12-402a-997d-386990ffa9ac
+
+### Geoproyección
+
+Atlas animado y pronóstico de dengue y varicela en 1.122 municipios con 16 años de datos Sivigila.
+
+https://github.com/user-attachments/assets/1314b17c-8655-4000-9b97-1336c97737fe
+
+### Asistente de taller
+
+Chat que responde sobre bahías, mecánicos, citas y repuestos generando consultas Cypher sobre Neo4j.
+
+https://github.com/user-attachments/assets/dce57806-3b5d-49c5-83ef-b6e1e1c0d791
+
+### Turnos
+
+Programación mensual del personal de imágenes diagnósticas con reglas laborales colombianas.
+
+https://github.com/user-attachments/assets/7d936f91-df0f-41c3-a702-93e88d4df8ec
+
+### Inchcape Insight Engine
+
+Tablero de ventas, finanzas, operación y posventa con alertas automáticas.
+
+https://github.com/user-attachments/assets/9796ed18-2f52-4ccb-ba90-a7aaeff76833
+
+### Motor Insight Engine
+
+Marketing, leads y ventas de concesionarios sobre Salesforce, con acceso por rol.
+
+https://github.com/user-attachments/assets/9661ed8d-99cf-4cb2-b240-42bb8374c6e4
+
+### Turnia
+
+Cuadro de guardia y permisos generado automáticamente, con equidad de cargas y sin internet.
+
+https://github.com/user-attachments/assets/23eea24e-94ca-49f1-b6f5-21fc9d23283e
 
 ## Stack
 
