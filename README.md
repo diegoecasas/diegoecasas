@@ -24,6 +24,3 @@ _Software developer from Colombia — Java/Spring Boot, React/Next.js and applie
 | [prompt-spec](https://github.com/diegoecasas/prompt-spec) | Skill que convierte peticiones vagas en specs con guardrails y criterios de salida | Claude Code |
 | [EventoAI](https://github.com/diegoecasas/EventoAI) | Asistente que responde preguntas de los asistentes a eventos | TypeScript, LLM |
 
-## Actividad
-
-![Lenguajes](https://github-readme-stats.vercel.app/api/top-langs/?username=diegoecasas&layout=compact&hide_border=true)
