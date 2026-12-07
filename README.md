@@ -7,7 +7,7 @@ _Software developer from Colombia — Java/Spring Boot, React/Next.js and applie
 - 🔨 Ahora mismo: **onecv.one**, plataforma de hojas de vida (Spring Boot + React + PostgreSQL)
 - 🤖 Explorando: skills y flujos agénticos para Claude Code
 - 🎓 Formación: Análisis y Desarrollo de Software (SENA)
-- 📫 Contacto: [Web](https://cursos-saas.vercel.app)
+- 📫 Contacto: [LinkedIn](https://www.linkedin.com/in/innovarquista/) · [Web](https://cursos-saas.vercel.app)
 
 ## Demos recientes
 
