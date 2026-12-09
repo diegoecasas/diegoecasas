@@ -1,6 +1,6 @@
 <h1>Hola, soy Diego E. Casas 👋</h1>
 
-**Desarrollador de software en Colombia.** Construyo backends en Java/Spring Boot, frontends en React/Next.js y herramientas de IA aplicada: skills y automatizaciones para Claude, RAG y agentes.
+**Desarrollador de software en Colombia.** Construyo backends en Java/Spring Boot y python, frontends en React/Next.js y streamlit, y herramientas de IA aplicada: skills y automatizaciones para Claude, RAG y agentes.
 
 _Software developer from Colombia — Java/Spring Boot, React/Next.js and applied AI tooling._
 
